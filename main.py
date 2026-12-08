@@ -3,9 +3,9 @@ import os
 
 ENTRY = (
     "HOOK 0-2s: alarm 06:00, $12→$18; VO 'AI farmed all night — win?' "
-    "LOOP '03:30 broke it.' CAPS word-by-word Montserrat low, $/time yellow=money. "
+    "LOOP '03:30 broke it.' CAPS word-by-word Montserrat low-center, $/time yellow=$. "
     "BEATS 02:00 +$2, 03:30 -$4 REHOOK 'sold!', 05:00 +$8→$18, "
-    "END 'farm tomorrow?' TOOLS GPT+ElevenLabs 1.0x+CapCut 9:16. Series: same alarm."
+    "END 'farm tomorrow?' TOOLS GPT+ElevenLabs 1x+CapCut 9:16. Series: same alarm"
 )
 
 
